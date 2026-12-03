@@ -1,0 +1,14 @@
+internal_data_20261203_git_exfil.csv
+  h_e858f2c2faea28 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "74a8ac048ef9ce9c28d6b63d9f3d036247c6b402",
+  "prompts": {},
+  "humans": {
+    "h_e858f2c2faea28": {
+      "author": "Test User <test@example.com>"
+    }
+  }
+}
